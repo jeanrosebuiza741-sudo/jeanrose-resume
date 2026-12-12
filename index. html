@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jean Rose Buiza - My First Webpage</title>
+<style>
+body{margin:0;font-family:Arial;background:#f2f2f2}
+.header{background:#ff9eb5;color:white;text-align:center;padding:30px 15px}
+.header h1{margin:0;font-size:32px}
+.nav{background:#333;text-align:center;padding:12px}
+.nav a{color:#ffb6c1;text-decoration:none;margin:0 12px;font-weight:bold}
+.card{background:#ffc0cb;margin:20px;padding:20px;border-radius:15px}
+.card h2{margin-top:0}
+.flex{display:flex;gap:15px;align-items:center}
+.flex img{width:110px;border-radius:10px}
+.footer{background:#333;color:#ffb6c1;text-align:center;padding:15px}
+.fb{display:flex;align-items:center;gap:8px}
+.fb img{width:22px;height:22px;border-radius:50%}
+</style>
+</head>
+<body>
+
+<div class="header">
+<h1>Welcome to my webpage!</h1>
+<p>Hello I am learning HTML and CSS</p>
+</div>
+
+<div class="nav">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Projects</a>
+<a href="#">Contact</a>
+</div>
+
+<div class="card">
+<h2>My Projects</h2>
+<p>My first webpage using HTML and CSS.</p>
+</div>
+
+<div class="card">
+<div class="flex">
+<img src="https://i.pravatar.cc/150?img=47" alt="My Photo">
+<div>
+<h2>About Me</h2>
+<p>My name is Jean Rose Buiza. I am a student learning how to create webpages.</p>
+</div>
+</div>
+
+<h2>Education</h2>
+<p>Gate, Bulan, Sorsogon<br>Bachelor of Science in Information Technology, 2026 - Present</p>
+
+<h2>Skills</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>Creativity</li>
+<li>Hardworking</li>
+</ul>
+
+<h2>Languages</h2>
+<ul>
+<li>Bikol</li>
+<li>Filipino</li>
+<li>English</li>
+</ul>
+</div>
+
+<div class="card">
+<h2 style="text-align:center">Contact Me</h2>
+<div class="flex">
+<img src="https://i.pravatar.cc/150?img=47" alt="My Photo">
+<div>
+<p>📧 jeanrosebuiza@gmail.com</p>
+<p>📞 09XXXXXXXXX</p>
+<p>📍 Gate, Bulan, Sorsogon</p>
+<p class="fb"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/2048px-2021_Facebook_icon.svg.png"> Jean Rose Buiza</p>
+</div>
+</div>
+</div>
+
+<div class="footer">© 2026 My First Webpage</div>
+
+</body>
+</html>
